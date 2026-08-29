@@ -1,0 +1,21 @@
+{
+  "name": "ai-coding-course",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI 编程体系课：面向有经验开发者的 AI 编程方法论与工程实践",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && npm run build:search",
+    "build:search": "node scripts/check-search-index.mjs",
+    "preview": "vitepress preview docs",
+    "new": "node scripts/new-chapter.mjs"
+  },
+  "devDependencies": {
+    "pagefind": "^1.5.2",
+    "vitepress": "^1.6.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

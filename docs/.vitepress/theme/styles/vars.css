@@ -1,0 +1,198 @@
+/* =============================================================================
+   设计 Token —— 全站唯一的颜色 / 圆角 / 阴影 / 动效 / 字体来源
+   组件与页面样式一律引用这里的变量，禁止硬编码色值。
+   ========================================================================== */
+
+:root {
+  /* ---------- 品牌与强调色 ---------- */
+  --ac-indigo: #6366f1;
+  --ac-indigo-soft: #818cf8;
+  --ac-indigo-deep: #4338ca;
+  --ac-cyan: #22d3ee;
+  --ac-sky: #38bdf8;
+  --ac-gradient: linear-gradient(120deg, #6366f1 0%, #818cf8 45%, #22d3ee 100%);
+  --ac-gradient-soft: linear-gradient(135deg, rgba(99, 102, 241, 0.14) 0%, rgba(34, 211, 238, 0.12) 100%);
+
+  /* ---------- 功能色 ---------- */
+  --ac-success: #34d399;
+  --ac-warning: #fbbf24;
+  --ac-danger: #f87171;
+  --ac-info: #38bdf8;
+
+  /* ---------- 中性面 ---------- */
+  --ac-bg: #ffffff;
+  --ac-bg-soft: #f7f8fc;
+  --ac-bg-elev: #ffffff;
+  --ac-bg-deep: #0b0f1a;
+  --ac-bg-deep-2: #131a2b;
+  --ac-bg-glass: rgba(255, 255, 255, 0.72);
+
+  --ac-text: #1e293b;
+  --ac-text-2: #64748b;
+  --ac-text-3: #94a3b8;
+
+  --ac-border: rgba(15, 23, 42, 0.1);
+  --ac-border-strong: rgba(15, 23, 42, 0.18);
+  --ac-divider: rgba(15, 23, 42, 0.08);
+
+  /* ---------- 圆角 ---------- */
+  --ac-radius-xs: 6px;
+  --ac-radius-sm: 8px;
+  --ac-radius-md: 12px;
+  --ac-radius-lg: 16px;
+  --ac-radius-xl: 22px;
+  --ac-radius-pill: 999px;
+
+  /* ---------- 阴影 ---------- */
+  --ac-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --ac-shadow-md: 0 8px 24px -8px rgba(15, 23, 42, 0.18);
+  --ac-shadow-lg: 0 22px 48px -20px rgba(15, 23, 42, 0.28);
+  --ac-shadow-glow: 0 18px 40px -18px rgba(99, 102, 241, 0.55);
+
+  /* ---------- 动效 ---------- */
+  --ac-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ac-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ac-duration: 0.22s;
+
+  /* ---------- 字体 ---------- */
+  --ac-font-sans: 'PingFang SC', 'HarmonyOS Sans SC', 'Source Han Sans SC',
+    'Microsoft YaHei', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ac-font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace,
+    SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  /* ---------- 布局 ---------- */
+  --ac-maxw: 1440px;
+  --ac-content-w: 760px;
+
+  /* ==========================================================================
+     VitePress 变量映射（浅色模式）
+     ======================================================================= */
+  --vp-c-brand-1: #5b5ff0;
+  --vp-c-brand-2: #6366f1;
+  --vp-c-brand-3: #818cf8;
+  --vp-c-brand-soft: rgba(99, 102, 241, 0.12);
+
+  --vp-c-bg: var(--ac-bg);
+  --vp-c-bg-alt: var(--ac-bg-soft);
+  --vp-c-bg-elv: var(--ac-bg-elev);
+  --vp-c-bg-soft: var(--ac-bg-soft);
+
+  --vp-c-text-1: var(--ac-text);
+  --vp-c-text-2: var(--ac-text-2);
+  --vp-c-text-3: var(--ac-text-3);
+
+  --vp-c-border: var(--ac-border-strong);
+  --vp-c-divider: var(--ac-divider);
+  --vp-c-gutter: var(--ac-divider);
+
+  --vp-c-tip-1: var(--ac-cyan);
+  --vp-c-tip-2: #0891b2;
+  --vp-c-tip-3: #0e7490;
+  --vp-c-tip-soft: rgba(34, 211, 238, 0.14);
+
+  --vp-c-warning-1: var(--ac-warning);
+  --vp-c-warning-2: #d97706;
+  --vp-c-warning-3: #b45309;
+  --vp-c-warning-soft: rgba(251, 191, 36, 0.16);
+
+  --vp-c-danger-1: var(--ac-danger);
+  --vp-c-danger-2: #dc2626;
+  --vp-c-danger-3: #b91c1c;
+  --vp-c-danger-soft: rgba(248, 113, 113, 0.14);
+
+  --vp-c-note-1: var(--ac-sky);
+  --vp-c-note-2: #0284c7;
+  --vp-c-note-3: #0369a1;
+  --vp-c-note-soft: rgba(56, 189, 248, 0.14);
+
+  --vp-c-important-1: var(--ac-indigo-soft);
+  --vp-c-important-2: var(--ac-indigo);
+  --vp-c-important-3: var(--ac-indigo-deep);
+  --vp-c-important-soft: rgba(99, 102, 241, 0.14);
+
+  --vp-c-caution-1: #fb923c;
+  --vp-c-caution-2: #ea580c;
+  --vp-c-caution-3: #c2410c;
+  --vp-c-caution-soft: rgba(251, 146, 60, 0.16);
+
+  --vp-font-family-base: var(--ac-font-sans);
+  --vp-font-family-mono: var(--ac-font-mono);
+
+  --vp-code-block-bg: #0f1729;
+  --vp-code-color: #e2e8f0;
+  --vp-code-bg: rgba(99, 102, 241, 0.09);
+  --vp-code-line-highlight-color: rgba(99, 102, 241, 0.14);
+
+  --vp-custom-block-code-bg: var(--vp-code-block-bg);
+}
+
+/* ==========================================================================
+   深色模式（站点默认）
+   ========================================================================== */
+.dark {
+  --ac-bg: #0b0f1a;
+  --ac-bg-soft: #131a2b;
+  --ac-bg-elev: #151d31;
+  --ac-bg-glass: rgba(19, 26, 43, 0.72);
+
+  --ac-text: #e6eaf2;
+  --ac-text-2: #94a3b8;
+  --ac-text-3: #6b7a90;
+
+  --ac-border: rgba(148, 163, 184, 0.16);
+  --ac-border-strong: rgba(148, 163, 184, 0.26);
+  --ac-divider: rgba(148, 163, 184, 0.12);
+
+  --ac-shadow-md: 0 10px 30px -12px rgba(0, 0, 0, 0.7);
+  --ac-shadow-lg: 0 26px 56px -24px rgba(0, 0, 0, 0.85);
+  --ac-shadow-glow: 0 20px 46px -18px rgba(99, 102, 241, 0.6);
+
+  --vp-c-brand-1: #818cf8;
+  --vp-c-brand-2: #6366f1;
+  --vp-c-brand-3: #4f46e5;
+  --vp-c-brand-soft: rgba(129, 140, 248, 0.16);
+
+  --vp-c-bg: var(--ac-bg);
+  --vp-c-bg-alt: var(--ac-bg-soft);
+  --vp-c-bg-elv: var(--ac-bg-elev);
+  --vp-c-bg-soft: var(--ac-bg-soft);
+
+  --vp-c-text-1: var(--ac-text);
+  --vp-c-text-2: var(--ac-text-2);
+  --vp-c-text-3: var(--ac-text-3);
+
+  --vp-c-border: var(--ac-border);
+  --vp-c-divider: var(--ac-divider);
+  --vp-c-gutter: var(--ac-divider);
+
+  --vp-c-tip-1: var(--ac-cyan);
+  --vp-c-tip-2: #67e8f9;
+  --vp-c-tip-3: #22d3ee;
+  --vp-c-tip-soft: rgba(34, 211, 238, 0.12);
+
+  --vp-c-warning-1: var(--ac-warning);
+  --vp-c-warning-2: #fcd34d;
+  --vp-c-warning-3: #fbbf24;
+  --vp-c-warning-soft: rgba(251, 191, 36, 0.12);
+
+  --vp-c-danger-1: var(--ac-danger);
+  --vp-c-danger-2: #fca5a5;
+  --vp-c-danger-3: #f87171;
+  --vp-c-danger-soft: rgba(248, 113, 113, 0.12);
+
+  --vp-c-note-1: var(--ac-sky);
+  --vp-c-note-2: #7dd3fc;
+  --vp-c-note-3: #38bdf8;
+  --vp-c-note-soft: rgba(56, 189, 248, 0.12);
+
+  --vp-c-important-1: #a5b4fc;
+  --vp-c-important-2: #818cf8;
+  --vp-c-important-3: #6366f1;
+  --vp-c-important-soft: rgba(129, 140, 248, 0.14);
+
+  --vp-code-block-bg: #0d1322;
+  --vp-code-color: #e2e8f0;
+  --vp-code-bg: rgba(129, 140, 248, 0.14);
+  --vp-code-line-highlight-color: rgba(129, 140, 248, 0.16);
+}
